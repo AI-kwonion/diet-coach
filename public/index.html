@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="diet-coach">
+<meta name="theme-color" content="#e9ecef">
+<title>diet-coach</title>
+<link rel="stylesheet" href="style.css">
+<script src="rules.js" defer></script>
+<script src="demo.js" defer></script>
+<script src="vendor/anthropic-sdk.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<main id="app" class="view"></main>
+<div id="fab" class="fab" hidden><button class="btn pri" data-act="go" data-to="add">＋ 넣기</button></div>
+<div id="busy" class="busy" hidden><span>읽는 중…</span><button class="btn ghost sm" data-act="stop">그만</button></div>
+<div id="toast" class="toast" hidden></div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Vercel CLI link to the diet-coach project (local only)
+.vercel
+# env files the Vercel CLI writes (OIDC token); this static site needs none
+.env*

@@ -1,5 +1,7 @@
 # diet-coach
 
+**Live: https://diet-coach-kr.vercel.app**
+
 A browser-only diet log in Korean: weight, meals, workouts, a 16:8 fasting timer and a plan line.
 No login, no server. Records stay in your browser (`localStorage`); export them to a JSON file to back up or move.
 
